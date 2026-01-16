@@ -20,7 +20,7 @@ namespace CurrencyConverter
         private void button1_Click(object sender, EventArgs e)
         {
             double amount;
-            double rate = 1;
+            //double rate = 1;
 
             if (txtAmount.Text == "" || cmbFrom.SelectedIndex == -1 || cmbTo.SelectedIndex == -1)
             {

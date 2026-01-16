@@ -81,33 +81,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Untitled design %2816%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\rr.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Untitled design %2816%291.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\global-currency-background_115579-405.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\OIP %283%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\OIP %282%29.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\money-currency-exchange-money-transfer-stock-exchange-currencies-dollar-euro-pound-yen_228260-472.jpg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\finance-background-lmbrnieyixwr61g9.jpg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\Untitled design %2816%292.png" />
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Resources\background.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
